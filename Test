@@ -1,1 +1,15 @@
+import os
+import pandas as pd
+import numpy as np
+from datetime import datetime
 
+current_date = datetime.now().strftime("%Y%m%d")
+pd.set_option('display.max_rows', None)      # Show all rows
+pd.set_option('display.max_columns', None)   # Show all columns
+pd.set_option('display.width', 1000)         # Set display width to 1000 or more
+pd.set_option('display.colheader_justify', 'left')  # Align column headers 
+
+
+folder_path = "https://docs.google.com/spreadsheets/d/1QbpHXAWlwLTLFzRbKfS4yEIq-RRnxROo6wNUeG-FxcU/export?format=csv"
+df = pd.read_csv(folder_path)
+df.head()
